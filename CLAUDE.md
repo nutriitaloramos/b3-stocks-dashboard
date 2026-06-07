@@ -2,6 +2,10 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## Idioma
+
+Sempre se comunique com o usuário em **português brasileiro (pt-BR)**. Isso inclui todas as respostas, explicações, perguntas, resumos e mensagens de status.
+
 ## Running the app
 
 ```bash
