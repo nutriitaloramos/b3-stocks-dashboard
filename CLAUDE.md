@@ -18,3 +18,9 @@ This is a single-page Streamlit dashboard tracking B3 stocks (PETR4, ITUB4, VALE
 - **`app.py`** — UI layer. Wires sidebar date pickers to `data.py` calls, then renders metric cards and charts from `charts.py` via Streamlit.
 
 `TICKERS` and `COLORS` in `data.py` are the single source of truth for which stocks are tracked and their brand colors. Adding a new ticker means updating both dicts there — no other file needs to change.
+
+## GitHub
+
+Repository: https://github.com/nutriitaloramos/b3-stocks-dashboard
+
+Every file edit or write made by Claude Code is automatically committed and pushed to GitHub via a PostToolUse hook configured in `.claude/settings.json`. The commit message is `Auto-update: YYYY-MM-DD HH:MM:SS`. No manual `git push` is needed after Claude makes changes.
